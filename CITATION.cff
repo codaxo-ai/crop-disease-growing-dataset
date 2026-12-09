@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+title: A crop-disease classifier that grows with its data, in Python
+authors:
+  - name: CODAXO
+license: MIT
+url: https://codaxo.ai/en/insights/crop-disease-classifier-growing-dataset/
+date-released: 2026-12-08

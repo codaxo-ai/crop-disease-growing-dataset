@@ -1,0 +1,3047 @@
+{
+ "budget": {
+  "batch_size": 32,
+  "epochs": 10,
+  "input_size": 224,
+  "label_smoothing": 0.1,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.05
+ },
+ "confusion_final": {
+  "labels": [
+   "apple__healthy",
+   "apple__rust",
+   "apple__scab",
+   "bean__angular_leaf_spot",
+   "bean__healthy",
+   "bean__rust",
+   "bell_pepper__healthy",
+   "bell_pepper__leaf_spot",
+   "blueberry__healthy",
+   "cherry__healthy",
+   "corn__gray_leaf_spot",
+   "corn__leaf_blight",
+   "corn__rust",
+   "grape__black_rot",
+   "grape__healthy",
+   "peach__healthy",
+   "potato__early_blight",
+   "potato__late_blight",
+   "raspberry__healthy",
+   "soybean__healthy",
+   "squash__powdery_mildew",
+   "strawberry__healthy",
+   "tomato__bacterial_spot",
+   "tomato__early_blight",
+   "tomato__healthy",
+   "tomato__late_blight",
+   "tomato__leaf_mold",
+   "tomato__mosaic_virus",
+   "tomato__septoria_leaf_spot",
+   "tomato__yellow_virus"
+  ],
+  "matrix": [
+   [
+    15,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    16,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    14,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    85,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    83,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    87,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    10,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    13,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   [
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    21,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    9,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    10,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    34,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    24,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    13,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    13,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    22,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    11,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    5,
+    0,
+    0,
+    1,
+    0,
+    2,
+    0
+   ],
+   [
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    7,
+    0,
+    1,
+    0,
+    0,
+    0,
+    3,
+    0,
+    4,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    0,
+    0,
+    20,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    10,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    26,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    3,
+    0,
+    0,
+    16,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    8,
+    5,
+    1,
+    0,
+    1,
+    0,
+    5,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    9,
+    0,
+    2,
+    0,
+    0,
+    3,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    8,
+    0,
+    0,
+    1,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    0,
+    15,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    13,
+    1,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    5,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5,
+    1,
+    0,
+    0,
+    0,
+    0,
+    22,
+    1
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    1,
+    0,
+    13
+   ]
+  ],
+  "model": "convnext_tiny",
+  "seed": 0,
+  "weakest_labels": [
+   "apple__scab",
+   "bell_pepper__healthy",
+   "cherry__healthy",
+   "corn__gray_leaf_spot",
+   "potato__early_blight",
+   "potato__late_blight",
+   "soybean__healthy",
+   "tomato__bacterial_spot",
+   "tomato__early_blight",
+   "tomato__healthy",
+   "tomato__late_blight",
+   "tomato__leaf_mold",
+   "tomato__mosaic_virus",
+   "tomato__septoria_leaf_spot",
+   "tomato__yellow_virus"
+  ]
+ },
+ "data": {
+  "excluded": {
+   "plantdoc": {
+    "class_not_used": 2,
+    "exact_duplicate_of": 3,
+    "label_conflict": 18
+   }
+  },
+  "rounds": {
+   "1": {
+    "labels_seen": 3,
+    "manifest_version_sha256": "fe227368a47b3a250a91f3f5dc7880624572c304fac39662270745c897b7bd6a",
+    "new_images_of_seen_labels": 0,
+    "new_labels": [
+     "bean__angular_leaf_spot",
+     "bean__healthy",
+     "bean__rust"
+    ],
+    "new_train_images": 621,
+    "test_images_of_seen_labels": 261,
+    "train_images_so_far": 621
+   },
+   "2": {
+    "labels_seen": 13,
+    "manifest_version_sha256": "5e8cb4989f15a9d285f3ffec1a1e0a1245f6c3f3f5b95c0f548e7f315a09f707",
+    "new_images_of_seen_labels": 413,
+    "new_labels": [
+     "potato__early_blight",
+     "potato__late_blight",
+     "tomato__bacterial_spot",
+     "tomato__early_blight",
+     "tomato__healthy",
+     "tomato__late_blight",
+     "tomato__leaf_mold",
+     "tomato__mosaic_virus",
+     "tomato__septoria_leaf_spot",
+     "tomato__yellow_virus"
+    ],
+    "new_train_images": 872,
+    "test_images_of_seen_labels": 456,
+    "train_images_so_far": 1493
+   },
+   "3": {
+    "labels_seen": 20,
+    "manifest_version_sha256": "8e79464297d1d632b17ae862dbe2981217bb501a14563502ff60a0a9dfbbaabd",
+    "new_images_of_seen_labels": 298,
+    "new_labels": [
+     "bell_pepper__healthy",
+     "bell_pepper__leaf_spot",
+     "corn__gray_leaf_spot",
+     "corn__leaf_blight",
+     "corn__rust",
+     "soybean__healthy",
+     "squash__powdery_mildew"
+    ],
+    "new_train_images": 634,
+    "test_images_of_seen_labels": 599,
+    "train_images_so_far": 2127
+   },
+   "4": {
+    "labels_seen": 30,
+    "manifest_version_sha256": "2fa87818cfa93bd92151a0d85fc505c9b3ce20d50d832f92276a51344188b50d",
+    "new_images_of_seen_labels": 218,
+    "new_labels": [
+     "apple__healthy",
+     "apple__rust",
+     "apple__scab",
+     "blueberry__healthy",
+     "cherry__healthy",
+     "grape__black_rot",
+     "grape__healthy",
+     "peach__healthy",
+     "raspberry__healthy",
+     "strawberry__healthy"
+    ],
+    "new_train_images": 938,
+    "test_images_of_seen_labels": 785,
+    "train_images_so_far": 3065
+   }
+  },
+  "sources": {
+   "ibean": {
+    "files_found": 1295,
+    "images_in_near_duplicate_clusters": 0,
+    "images_kept": 1295,
+    "labels": 3,
+    "largest_cluster": 1,
+    "near_duplicate_clusters": 0,
+    "near_duplicate_clusters_mixed_labels": 0
+   },
+   "plantdoc": {
+    "files_found": 2578,
+    "images_in_near_duplicate_clusters": 119,
+    "images_kept": 2555,
+    "labels": 27,
+    "largest_cluster": 3,
+    "near_duplicate_clusters": 59,
+    "near_duplicate_clusters_mixed_labels": 23
+   }
+  },
+  "test": {
+   "images": 785,
+   "labels_under_threshold": [],
+   "per_label": {
+    "apple__healthy": {
+     "test": 19,
+     "train": 72
+    },
+    "apple__rust": {
+     "test": 18,
+     "train": 71
+    },
+    "apple__scab": {
+     "test": 19,
+     "train": 74
+    },
+    "bean__angular_leaf_spot": {
+     "test": 87,
+     "train": 345
+    },
+    "bean__healthy": {
+     "test": 86,
+     "train": 341
+    },
+    "bean__rust": {
+     "test": 88,
+     "train": 348
+    },
+    "bell_pepper__healthy": {
+     "test": 13,
+     "train": 48
+    },
+    "bell_pepper__leaf_spot": {
+     "test": 15,
+     "train": 56
+    },
+    "blueberry__healthy": {
+     "test": 24,
+     "train": 92
+    },
+    "cherry__healthy": {
+     "test": 12,
+     "train": 45
+    },
+    "corn__gray_leaf_spot": {
+     "test": 14,
+     "train": 51
+    },
+    "corn__leaf_blight": {
+     "test": 38,
+     "train": 151
+    },
+    "corn__rust": {
+     "test": 24,
+     "train": 92
+    },
+    "grape__black_rot": {
+     "test": 13,
+     "train": 51
+    },
+    "grape__healthy": {
+     "test": 14,
+     "train": 55
+    },
+    "peach__healthy": {
+     "test": 23,
+     "train": 89
+    },
+    "potato__early_blight": {
+     "test": 24,
+     "train": 88
+    },
+    "potato__late_blight": {
+     "test": 22,
+     "train": 78
+    },
+    "raspberry__healthy": {
+     "test": 24,
+     "train": 95
+    },
+    "soybean__healthy": {
+     "test": 13,
+     "train": 52
+    },
+    "squash__powdery_mildew": {
+     "test": 26,
+     "train": 104
+    },
+    "strawberry__healthy": {
+     "test": 20,
+     "train": 76
+    },
+    "tomato__bacterial_spot": {
+     "test": 22,
+     "train": 87
+    },
+    "tomato__early_blight": {
+     "test": 16,
+     "train": 72
+    },
+    "tomato__healthy": {
+     "test": 13,
+     "train": 50
+    },
+    "tomato__late_blight": {
+     "test": 21,
+     "train": 90
+    },
+    "tomato__leaf_mold": {
+     "test": 19,
+     "train": 72
+    },
+    "tomato__mosaic_virus": {
+     "test": 10,
+     "train": 44
+    },
+    "tomato__septoria_leaf_spot": {
+     "test": 32,
+     "train": 117
+    },
+    "tomato__yellow_virus": {
+     "test": 16,
+     "train": 59
+    }
+   },
+   "smallest_label_test_images": 10
+  }
+ },
+ "detail_model": "convnext_tiny",
+ "error_analysis": {
+  "models": {
+   "convnext_tiny": {
+    "accuracy": {
+     "max": 0.8141,
+     "mean": 0.7997,
+     "min": 0.7869,
+     "values": [
+      0.8141,
+      0.7981,
+      0.7869
+     ]
+    },
+    "accuracy_by_round_added": {
+     "added_last_round": {
+      "max": 0.8784,
+      "mean": 0.8581,
+      "min": 0.8243,
+      "values": [
+       0.8716,
+       0.8784,
+       0.8243
+      ]
+     },
+     "earlier_rounds": {
+      "max": 0.7962,
+      "mean": 0.7815,
+      "min": 0.7731,
+      "values": [
+       0.7962,
+       0.7731,
+       0.7752
+      ]
+     }
+    },
+    "accuracy_by_source": {
+     "ibean": {
+      "max": 0.9712,
+      "mean": 0.9696,
+      "min": 0.9663,
+      "values": [
+       0.9712,
+       0.9663,
+       0.9712
+      ]
+     },
+     "plantdoc": {
+      "max": 0.7356,
+      "mean": 0.7147,
+      "min": 0.6947,
+      "values": [
+       0.7356,
+       0.7139,
+       0.6947
+      ]
+     }
+    },
+    "macro_f1": {
+     "max": 0.7435,
+     "mean": 0.7204,
+     "min": 0.7,
+     "values": [
+      0.7435,
+      0.7175,
+      0.7
+     ]
+    },
+    "recall_vs_train_images": {
+     "per_label": {
+      "apple__healthy": {
+       "recall": 0.8444,
+       "train_images": 57
+      },
+      "apple__rust": {
+       "recall": 0.8667,
+       "train_images": 56
+      },
+      "apple__scab": {
+       "recall": 0.6667,
+       "train_images": 59
+      },
+      "bean__angular_leaf_spot": {
+       "recall": 0.9662,
+       "train_images": 276
+      },
+      "bean__healthy": {
+       "recall": 0.9952,
+       "train_images": 272
+      },
+      "bean__rust": {
+       "recall": 0.9476,
+       "train_images": 278
+      },
+      "bell_pepper__healthy": {
+       "recall": 0.5333,
+       "train_images": 38
+      },
+      "bell_pepper__leaf_spot": {
+       "recall": 0.7222,
+       "train_images": 44
+      },
+      "blueberry__healthy": {
+       "recall": 0.8772,
+       "train_images": 73
+      },
+      "cherry__healthy": {
+       "recall": 0.7407,
+       "train_images": 36
+      },
+      "corn__gray_leaf_spot": {
+       "recall": 0.7879,
+       "train_images": 40
+      },
+      "corn__leaf_blight": {
+       "recall": 0.8,
+       "train_images": 121
+      },
+      "corn__rust": {
+       "recall": 0.9298,
+       "train_images": 73
+      },
+      "grape__black_rot": {
+       "recall": 0.7273,
+       "train_images": 40
+      },
+      "grape__healthy": {
+       "recall": 0.8182,
+       "train_images": 44
+      },
+      "peach__healthy": {
+       "recall": 0.9444,
+       "train_images": 71
+      },
+      "potato__early_blight": {
+       "recall": 0.3167,
+       "train_images": 68
+      },
+      "potato__late_blight": {
+       "recall": 0.4444,
+       "train_images": 63
+      },
+      "raspberry__healthy": {
+       "recall": 0.9474,
+       "train_images": 76
+      },
+      "soybean__healthy": {
+       "recall": 0.7576,
+       "train_images": 41
+      },
+      "squash__powdery_mildew": {
+       "recall": 1.0,
+       "train_images": 83
+      },
+      "strawberry__healthy": {
+       "recall": 1.0,
+       "train_images": 60
+      },
+      "tomato__bacterial_spot": {
+       "recall": 0.3889,
+       "train_images": 69
+      },
+      "tomato__early_blight": {
+       "recall": 0.2821,
+       "train_images": 59
+      },
+      "tomato__healthy": {
+       "recall": 0.6333,
+       "train_images": 40
+      },
+      "tomato__late_blight": {
+       "recall": 0.6111,
+       "train_images": 72
+      },
+      "tomato__leaf_mold": {
+       "recall": 0.5111,
+       "train_images": 57
+      },
+      "tomato__mosaic_virus": {
+       "recall": 0.1852,
+       "train_images": 35
+      },
+      "tomato__septoria_leaf_spot": {
+       "recall": 0.6806,
+       "train_images": 93
+      },
+      "tomato__yellow_virus": {
+       "recall": 0.8333,
+       "train_images": 47
+      }
+     },
+     "spearman": 0.4852
+    },
+    "top_confused_pairs": [
+     {
+      "count_over_seeds": 18,
+      "predicted": "corn__gray_leaf_spot",
+      "true": "corn__leaf_blight"
+     },
+     {
+      "count_over_seeds": 17,
+      "predicted": "tomato__early_blight",
+      "true": "potato__early_blight"
+     },
+     {
+      "count_over_seeds": 16,
+      "predicted": "tomato__bacterial_spot",
+      "true": "tomato__septoria_leaf_spot"
+     },
+     {
+      "count_over_seeds": 13,
+      "predicted": "potato__late_blight",
+      "true": "potato__early_blight"
+     },
+     {
+      "count_over_seeds": 10,
+      "predicted": "tomato__leaf_mold",
+      "true": "tomato__late_blight"
+     },
+     {
+      "count_over_seeds": 9,
+      "predicted": "potato__early_blight",
+      "true": "potato__late_blight"
+     },
+     {
+      "count_over_seeds": 9,
+      "predicted": "tomato__septoria_leaf_spot",
+      "true": "tomato__bacterial_spot"
+     },
+     {
+      "count_over_seeds": 9,
+      "predicted": "tomato__septoria_leaf_spot",
+      "true": "tomato__early_blight"
+     },
+     {
+      "count_over_seeds": 9,
+      "predicted": "tomato__yellow_virus",
+      "true": "tomato__mosaic_virus"
+     },
+     {
+      "count_over_seeds": 8,
+      "predicted": "bean__angular_leaf_spot",
+      "true": "bean__rust"
+     }
+    ]
+   },
+   "swin_t": {
+    "accuracy": {
+     "max": 0.8045,
+     "mean": 0.7997,
+     "min": 0.7933,
+     "values": [
+      0.8013,
+      0.7933,
+      0.8045
+     ]
+    },
+    "accuracy_by_round_added": {
+     "added_last_round": {
+      "max": 0.8649,
+      "mean": 0.8581,
+      "min": 0.8446,
+      "values": [
+       0.8446,
+       0.8649,
+       0.8649
+      ]
+     },
+     "earlier_rounds": {
+      "max": 0.7878,
+      "mean": 0.7815,
+      "min": 0.771,
+      "values": [
+       0.7878,
+       0.771,
+       0.7857
+      ]
+     }
+    },
+    "accuracy_by_source": {
+     "ibean": {
+      "max": 0.976,
+      "mean": 0.9728,
+      "min": 0.9663,
+      "values": [
+       0.976,
+       0.976,
+       0.9663
+      ]
+     },
+     "plantdoc": {
+      "max": 0.7236,
+      "mean": 0.7131,
+      "min": 0.7019,
+      "values": [
+       0.7139,
+       0.7019,
+       0.7236
+      ]
+     }
+    },
+    "macro_f1": {
+     "max": 0.7302,
+     "mean": 0.7214,
+     "min": 0.7166,
+     "values": [
+      0.7174,
+      0.7166,
+      0.7302
+     ]
+    },
+    "recall_vs_train_images": {
+     "per_label": {
+      "apple__healthy": {
+       "recall": 0.8,
+       "train_images": 57
+      },
+      "apple__rust": {
+       "recall": 0.8,
+       "train_images": 56
+      },
+      "apple__scab": {
+       "recall": 0.6889,
+       "train_images": 59
+      },
+      "bean__angular_leaf_spot": {
+       "recall": 0.971,
+       "train_images": 276
+      },
+      "bean__healthy": {
+       "recall": 1.0,
+       "train_images": 272
+      },
+      "bean__rust": {
+       "recall": 0.9476,
+       "train_images": 278
+      },
+      "bell_pepper__healthy": {
+       "recall": 0.5333,
+       "train_images": 38
+      },
+      "bell_pepper__leaf_spot": {
+       "recall": 0.6944,
+       "train_images": 44
+      },
+      "blueberry__healthy": {
+       "recall": 0.9649,
+       "train_images": 73
+      },
+      "cherry__healthy": {
+       "recall": 0.6667,
+       "train_images": 36
+      },
+      "corn__gray_leaf_spot": {
+       "recall": 0.7879,
+       "train_images": 40
+      },
+      "corn__leaf_blight": {
+       "recall": 0.7667,
+       "train_images": 121
+      },
+      "corn__rust": {
+       "recall": 0.9123,
+       "train_images": 73
+      },
+      "grape__black_rot": {
+       "recall": 0.7273,
+       "train_images": 40
+      },
+      "grape__healthy": {
+       "recall": 0.8485,
+       "train_images": 44
+      },
+      "peach__healthy": {
+       "recall": 0.9444,
+       "train_images": 71
+      },
+      "potato__early_blight": {
+       "recall": 0.3667,
+       "train_images": 68
+      },
+      "potato__late_blight": {
+       "recall": 0.3556,
+       "train_images": 63
+      },
+      "raspberry__healthy": {
+       "recall": 0.9474,
+       "train_images": 76
+      },
+      "soybean__healthy": {
+       "recall": 0.7273,
+       "train_images": 41
+      },
+      "squash__powdery_mildew": {
+       "recall": 0.9841,
+       "train_images": 83
+      },
+      "strawberry__healthy": {
+       "recall": 1.0,
+       "train_images": 60
+      },
+      "tomato__bacterial_spot": {
+       "recall": 0.2963,
+       "train_images": 69
+      },
+      "tomato__early_blight": {
+       "recall": 0.3077,
+       "train_images": 59
+      },
+      "tomato__healthy": {
+       "recall": 0.6333,
+       "train_images": 40
+      },
+      "tomato__late_blight": {
+       "recall": 0.6667,
+       "train_images": 72
+      },
+      "tomato__leaf_mold": {
+       "recall": 0.4444,
+       "train_images": 57
+      },
+      "tomato__mosaic_virus": {
+       "recall": 0.3704,
+       "train_images": 35
+      },
+      "tomato__septoria_leaf_spot": {
+       "recall": 0.6944,
+       "train_images": 93
+      },
+      "tomato__yellow_virus": {
+       "recall": 0.9444,
+       "train_images": 47
+      }
+     },
+     "spearman": 0.4693
+    },
+    "top_confused_pairs": [
+     {
+      "count_over_seeds": 21,
+      "predicted": "corn__gray_leaf_spot",
+      "true": "corn__leaf_blight"
+     },
+     {
+      "count_over_seeds": 13,
+      "predicted": "tomato__early_blight",
+      "true": "potato__early_blight"
+     },
+     {
+      "count_over_seeds": 13,
+      "predicted": "tomato__septoria_leaf_spot",
+      "true": "tomato__bacterial_spot"
+     },
+     {
+      "count_over_seeds": 13,
+      "predicted": "tomato__yellow_virus",
+      "true": "tomato__mosaic_virus"
+     },
+     {
+      "count_over_seeds": 13,
+      "predicted": "tomato__bacterial_spot",
+      "true": "tomato__septoria_leaf_spot"
+     },
+     {
+      "count_over_seeds": 12,
+      "predicted": "potato__early_blight",
+      "true": "potato__late_blight"
+     },
+     {
+      "count_over_seeds": 11,
+      "predicted": "apple__rust",
+      "true": "apple__scab"
+     },
+     {
+      "count_over_seeds": 10,
+      "predicted": "potato__late_blight",
+      "true": "potato__early_blight"
+     },
+     {
+      "count_over_seeds": 9,
+      "predicted": "tomato__septoria_leaf_spot",
+      "true": "tomato__early_blight"
+     },
+     {
+      "count_over_seeds": 8,
+      "predicted": "bean__angular_leaf_spot",
+      "true": "bean__rust"
+     }
+    ]
+   }
+  },
+  "setup": "base",
+  "validation_images": 624
+ },
+ "final_test": {
+  "final_setup": "base",
+  "models": {
+   "convnext_tiny": {
+    "after": {
+     "accuracy": {
+      "max": 0.8306,
+      "mean": 0.8238,
+      "min": 0.8204,
+      "values": [
+       0.8306,
+       0.8204,
+       0.8204
+      ]
+     },
+     "macro_f1": {
+      "max": 0.7715,
+      "mean": 0.7623,
+      "min": 0.7565,
+      "values": [
+       0.7715,
+       0.7565,
+       0.7591
+      ]
+     },
+     "setup": "base"
+    },
+    "before": {
+     "accuracy": {
+      "max": 0.8306,
+      "mean": 0.8238,
+      "min": 0.8204,
+      "values": [
+       0.8306,
+       0.8204,
+       0.8204
+      ]
+     },
+     "macro_f1": {
+      "max": 0.7715,
+      "mean": 0.7623,
+      "min": 0.7565,
+      "values": [
+       0.7715,
+       0.7565,
+       0.7591
+      ]
+     },
+     "setup": "base"
+    }
+   },
+   "swin_t": {
+    "after": {
+     "accuracy": {
+      "max": 0.8217,
+      "mean": 0.8191,
+      "min": 0.8153,
+      "values": [
+       0.8204,
+       0.8217,
+       0.8153
+      ]
+     },
+     "macro_f1": {
+      "max": 0.765,
+      "mean": 0.7593,
+      "min": 0.7504,
+      "values": [
+       0.765,
+       0.7626,
+       0.7504
+      ]
+     },
+     "setup": "base"
+    },
+    "before": {
+     "accuracy": {
+      "max": 0.8217,
+      "mean": 0.8191,
+      "min": 0.8153,
+      "values": [
+       0.8204,
+       0.8217,
+       0.8153
+      ]
+     },
+     "macro_f1": {
+      "max": 0.765,
+      "mean": 0.7593,
+      "min": 0.7504,
+      "values": [
+       0.765,
+       0.7626,
+       0.7504
+      ]
+     },
+     "setup": "base"
+    }
+   }
+  }
+ },
+ "iterations": {
+  "final_setup": "base",
+  "rule": "keep a change only if, for both models, the mean validation macro-F1 gain over 3 seeds is larger than the seed range of the setup kept so far",
+  "steps": [
+   {
+    "change": null,
+    "setup": "base",
+    "val_macro_f1": {
+     "convnext_tiny": {
+      "max": 0.7435,
+      "mean": 0.7204,
+      "min": 0.7,
+      "values": [
+       0.7435,
+       0.7175,
+       0.7
+      ]
+     },
+     "swin_t": {
+      "max": 0.7302,
+      "mean": 0.7214,
+      "min": 0.7166,
+      "values": [
+       0.7174,
+       0.7166,
+       0.7302
+      ]
+     }
+    }
+   },
+   {
+    "change": "aug",
+    "decision": {
+     "keep": false,
+     "per_model": {
+      "convnext_tiny": {
+       "gain": 0.0199,
+       "keep": false,
+       "seed_range": 0.0434
+      },
+      "swin_t": {
+       "gain": -0.0006,
+       "keep": false,
+       "seed_range": 0.0136
+      }
+     }
+    },
+    "finding": "errors gather on photos unlike the training majority: wide shots, studio or stock backgrounds, odd orientation",
+    "overrides": {
+     "crop_scale_min": 0.25,
+     "rotation": 20,
+     "vertical_flip": true
+    },
+    "setup": "base+aug",
+    "val_macro_f1": {
+     "convnext_tiny": {
+      "max": 0.7523,
+      "mean": 0.7403,
+      "min": 0.721,
+      "values": [
+       0.7475,
+       0.721,
+       0.7523
+      ]
+     },
+     "swin_t": {
+      "max": 0.7219,
+      "mean": 0.7208,
+      "min": 0.7199,
+      "values": [
+       0.7206,
+       0.7199,
+       0.7219
+      ]
+     }
+    }
+   },
+   {
+    "change": "res256",
+    "decision": {
+     "keep": false,
+     "per_model": {
+      "convnext_tiny": {
+       "gain": 0.0212,
+       "keep": false,
+       "seed_range": 0.0434
+      },
+      "swin_t": {
+       "gain": 0.0025,
+       "keep": false,
+       "seed_range": 0.0136
+      }
+     }
+    },
+    "finding": "the most confused pairs are look-alike small lesions on the same crop",
+    "overrides": {
+     "input_size": 256
+    },
+    "setup": "base+res256",
+    "val_macro_f1": {
+     "convnext_tiny": {
+      "max": 0.7493,
+      "mean": 0.7416,
+      "min": 0.7294,
+      "values": [
+       0.746,
+       0.7493,
+       0.7294
+      ]
+     },
+     "swin_t": {
+      "max": 0.7325,
+      "mean": 0.7238,
+      "min": 0.7189,
+      "values": [
+       0.7189,
+       0.7202,
+       0.7325
+      ]
+     }
+    }
+   },
+   {
+    "change": "epochs20",
+    "decision": {
+     "keep": false,
+     "per_model": {
+      "convnext_tiny": {
+       "gain": -0.0005,
+       "keep": false,
+       "seed_range": 0.0434
+      },
+      "swin_t": {
+       "gain": -0.011,
+       "keep": false,
+       "seed_range": 0.0136
+      }
+     }
+    },
+    "finding": "training loss is still falling when the 10-epoch schedule ends",
+    "overrides": {
+     "epochs": 20
+    },
+    "setup": "base+epochs20",
+    "val_macro_f1": {
+     "convnext_tiny": {
+      "max": 0.7312,
+      "mean": 0.7198,
+      "min": 0.7044,
+      "values": [
+       0.7312,
+       0.7239,
+       0.7044
+      ]
+     },
+     "swin_t": {
+      "max": 0.7163,
+      "mean": 0.7104,
+      "min": 0.6991,
+      "values": [
+       0.7159,
+       0.6991,
+       0.7163
+      ]
+     }
+    }
+   }
+  ]
+ },
+ "models": {
+  "convnext_tiny": {
+   "cpu_ms_per_image": 44.6,
+   "cpu_threads": 4,
+   "final": {
+    "accuracy": {
+     "max": 0.8306,
+     "mean": 0.8238,
+     "min": 0.8204,
+     "values": [
+      0.8306,
+      0.8204,
+      0.8204
+     ]
+    },
+    "macro_f1": {
+     "max": 0.7715,
+     "mean": 0.7623,
+     "min": 0.7565,
+     "values": [
+      0.7715,
+      0.7565,
+      0.7591
+     ]
+    },
+    "recall": {
+     "apple__healthy": {
+      "max": 0.8421,
+      "mean": 0.807,
+      "min": 0.7895,
+      "values": [
+       0.7895,
+       0.7895,
+       0.8421
+      ]
+     },
+     "apple__rust": {
+      "max": 0.9444,
+      "mean": 0.9074,
+      "min": 0.8889,
+      "values": [
+       0.8889,
+       0.8889,
+       0.9444
+      ]
+     },
+     "apple__scab": {
+      "max": 0.7368,
+      "mean": 0.7368,
+      "min": 0.7368,
+      "values": [
+       0.7368,
+       0.7368,
+       0.7368
+      ]
+     },
+     "bean__angular_leaf_spot": {
+      "max": 0.977,
+      "mean": 0.977,
+      "min": 0.977,
+      "values": [
+       0.977,
+       0.977,
+       0.977
+      ]
+     },
+     "bean__healthy": {
+      "max": 0.9767,
+      "mean": 0.969,
+      "min": 0.9651,
+      "values": [
+       0.9651,
+       0.9651,
+       0.9767
+      ]
+     },
+     "bean__rust": {
+      "max": 0.9886,
+      "mean": 0.9811,
+      "min": 0.9773,
+      "values": [
+       0.9886,
+       0.9773,
+       0.9773
+      ]
+     },
+     "bell_pepper__healthy": {
+      "max": 0.7692,
+      "mean": 0.7436,
+      "min": 0.6923,
+      "values": [
+       0.7692,
+       0.7692,
+       0.6923
+      ]
+     },
+     "bell_pepper__leaf_spot": {
+      "max": 0.8667,
+      "mean": 0.8,
+      "min": 0.7333,
+      "values": [
+       0.8667,
+       0.7333,
+       0.8
+      ]
+     },
+     "blueberry__healthy": {
+      "max": 0.875,
+      "mean": 0.8611,
+      "min": 0.8333,
+      "values": [
+       0.875,
+       0.8333,
+       0.875
+      ]
+     },
+     "cherry__healthy": {
+      "max": 0.8333,
+      "mean": 0.75,
+      "min": 0.6667,
+      "values": [
+       0.75,
+       0.8333,
+       0.6667
+      ]
+     },
+     "corn__gray_leaf_spot": {
+      "max": 0.8571,
+      "mean": 0.7857,
+      "min": 0.7143,
+      "values": [
+       0.7143,
+       0.7857,
+       0.8571
+      ]
+     },
+     "corn__leaf_blight": {
+      "max": 0.9211,
+      "mean": 0.9035,
+      "min": 0.8947,
+      "values": [
+       0.8947,
+       0.9211,
+       0.8947
+      ]
+     },
+     "corn__rust": {
+      "max": 1.0,
+      "mean": 0.9722,
+      "min": 0.9583,
+      "values": [
+       1.0,
+       0.9583,
+       0.9583
+      ]
+     },
+     "grape__black_rot": {
+      "max": 1.0,
+      "mean": 0.9744,
+      "min": 0.9231,
+      "values": [
+       1.0,
+       0.9231,
+       1.0
+      ]
+     },
+     "grape__healthy": {
+      "max": 1.0,
+      "mean": 0.9524,
+      "min": 0.9286,
+      "values": [
+       0.9286,
+       1.0,
+       0.9286
+      ]
+     },
+     "peach__healthy": {
+      "max": 0.9565,
+      "mean": 0.942,
+      "min": 0.913,
+      "values": [
+       0.9565,
+       0.913,
+       0.9565
+      ]
+     },
+     "potato__early_blight": {
+      "max": 0.4583,
+      "mean": 0.4444,
+      "min": 0.4167,
+      "values": [
+       0.4583,
+       0.4583,
+       0.4167
+      ]
+     },
+     "potato__late_blight": {
+      "max": 0.3182,
+      "mean": 0.303,
+      "min": 0.2727,
+      "values": [
+       0.3182,
+       0.3182,
+       0.2727
+      ]
+     },
+     "raspberry__healthy": {
+      "max": 0.9583,
+      "mean": 0.8889,
+      "min": 0.8333,
+      "values": [
+       0.8333,
+       0.875,
+       0.9583
+      ]
+     },
+     "soybean__healthy": {
+      "max": 0.8462,
+      "mean": 0.7436,
+      "min": 0.6154,
+      "values": [
+       0.7692,
+       0.8462,
+       0.6154
+      ]
+     },
+     "squash__powdery_mildew": {
+      "max": 1.0,
+      "mean": 0.9615,
+      "min": 0.9231,
+      "values": [
+       1.0,
+       0.9231,
+       0.9615
+      ]
+     },
+     "strawberry__healthy": {
+      "max": 0.95,
+      "mean": 0.8833,
+      "min": 0.8,
+      "values": [
+       0.8,
+       0.9,
+       0.95
+      ]
+     },
+     "tomato__bacterial_spot": {
+      "max": 0.3636,
+      "mean": 0.3485,
+      "min": 0.3182,
+      "values": [
+       0.3636,
+       0.3182,
+       0.3636
+      ]
+     },
+     "tomato__early_blight": {
+      "max": 0.5625,
+      "mean": 0.5417,
+      "min": 0.5,
+      "values": [
+       0.5625,
+       0.5625,
+       0.5
+      ]
+     },
+     "tomato__healthy": {
+      "max": 0.6923,
+      "mean": 0.6154,
+      "min": 0.5385,
+      "values": [
+       0.6154,
+       0.5385,
+       0.6923
+      ]
+     },
+     "tomato__late_blight": {
+      "max": 0.7143,
+      "mean": 0.6984,
+      "min": 0.6667,
+      "values": [
+       0.7143,
+       0.7143,
+       0.6667
+      ]
+     },
+     "tomato__leaf_mold": {
+      "max": 0.6842,
+      "mean": 0.5789,
+      "min": 0.5263,
+      "values": [
+       0.6842,
+       0.5263,
+       0.5263
+      ]
+     },
+     "tomato__mosaic_virus": {
+      "max": 0.5,
+      "mean": 0.4667,
+      "min": 0.4,
+      "values": [
+       0.5,
+       0.5,
+       0.4
+      ]
+     },
+     "tomato__septoria_leaf_spot": {
+      "max": 0.6875,
+      "mean": 0.6458,
+      "min": 0.5625,
+      "values": [
+       0.6875,
+       0.6875,
+       0.5625
+      ]
+     },
+     "tomato__yellow_virus": {
+      "max": 0.8125,
+      "mean": 0.7708,
+      "min": 0.6875,
+      "values": [
+       0.8125,
+       0.6875,
+       0.8125
+      ]
+     }
+    },
+    "train_seconds": {
+     "max": 138.3,
+     "mean": 137.7,
+     "min": 137.3,
+     "values": [
+      138.3,
+      137.3,
+      137.5
+     ]
+    }
+   },
+   "params": 27843198,
+   "rounds": {
+    "1": {
+     "accuracy": 0.9847,
+     "labels": 3,
+     "macro_f1": 0.9848
+    },
+    "2": {
+     "accuracy": 0.7719,
+     "labels": 13,
+     "macro_f1": 0.6031
+    },
+    "3": {
+     "accuracy": 0.8013,
+     "labels": 20,
+     "macro_f1": 0.6885
+    },
+    "4": {
+     "accuracy": 0.8306,
+     "labels": 30,
+     "macro_f1": 0.7715
+    }
+   }
+  },
+  "swin_t": {
+   "cpu_ms_per_image": 61.7,
+   "cpu_threads": 4,
+   "final": {
+    "accuracy": {
+     "max": 0.8217,
+     "mean": 0.8191,
+     "min": 0.8153,
+     "values": [
+      0.8204,
+      0.8217,
+      0.8153
+     ]
+    },
+    "macro_f1": {
+     "max": 0.765,
+     "mean": 0.7593,
+     "min": 0.7504,
+     "values": [
+      0.765,
+      0.7626,
+      0.7504
+     ]
+    },
+    "recall": {
+     "apple__healthy": {
+      "max": 0.9474,
+      "mean": 0.9123,
+      "min": 0.8421,
+      "values": [
+       0.9474,
+       0.9474,
+       0.8421
+      ]
+     },
+     "apple__rust": {
+      "max": 1.0,
+      "mean": 0.9259,
+      "min": 0.8889,
+      "values": [
+       0.8889,
+       0.8889,
+       1.0
+      ]
+     },
+     "apple__scab": {
+      "max": 0.8947,
+      "mean": 0.8596,
+      "min": 0.8421,
+      "values": [
+       0.8421,
+       0.8421,
+       0.8947
+      ]
+     },
+     "bean__angular_leaf_spot": {
+      "max": 0.9655,
+      "mean": 0.9579,
+      "min": 0.9425,
+      "values": [
+       0.9425,
+       0.9655,
+       0.9655
+      ]
+     },
+     "bean__healthy": {
+      "max": 0.9767,
+      "mean": 0.969,
+      "min": 0.9651,
+      "values": [
+       0.9651,
+       0.9767,
+       0.9651
+      ]
+     },
+     "bean__rust": {
+      "max": 0.9659,
+      "mean": 0.9659,
+      "min": 0.9659,
+      "values": [
+       0.9659,
+       0.9659,
+       0.9659
+      ]
+     },
+     "bell_pepper__healthy": {
+      "max": 0.8462,
+      "mean": 0.7692,
+      "min": 0.6923,
+      "values": [
+       0.8462,
+       0.7692,
+       0.6923
+      ]
+     },
+     "bell_pepper__leaf_spot": {
+      "max": 0.8667,
+      "mean": 0.8667,
+      "min": 0.8667,
+      "values": [
+       0.8667,
+       0.8667,
+       0.8667
+      ]
+     },
+     "blueberry__healthy": {
+      "max": 0.9167,
+      "mean": 0.8611,
+      "min": 0.7917,
+      "values": [
+       0.9167,
+       0.875,
+       0.7917
+      ]
+     },
+     "cherry__healthy": {
+      "max": 0.75,
+      "mean": 0.75,
+      "min": 0.75,
+      "values": [
+       0.75,
+       0.75,
+       0.75
+      ]
+     },
+     "corn__gray_leaf_spot": {
+      "max": 0.7857,
+      "mean": 0.7619,
+      "min": 0.7143,
+      "values": [
+       0.7143,
+       0.7857,
+       0.7857
+      ]
+     },
+     "corn__leaf_blight": {
+      "max": 0.8947,
+      "mean": 0.8684,
+      "min": 0.8421,
+      "values": [
+       0.8684,
+       0.8947,
+       0.8421
+      ]
+     },
+     "corn__rust": {
+      "max": 1.0,
+      "mean": 1.0,
+      "min": 1.0,
+      "values": [
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     "grape__black_rot": {
+      "max": 1.0,
+      "mean": 0.9744,
+      "min": 0.9231,
+      "values": [
+       1.0,
+       0.9231,
+       1.0
+      ]
+     },
+     "grape__healthy": {
+      "max": 0.9286,
+      "mean": 0.881,
+      "min": 0.8571,
+      "values": [
+       0.8571,
+       0.9286,
+       0.8571
+      ]
+     },
+     "peach__healthy": {
+      "max": 0.9565,
+      "mean": 0.9275,
+      "min": 0.913,
+      "values": [
+       0.913,
+       0.913,
+       0.9565
+      ]
+     },
+     "potato__early_blight": {
+      "max": 0.4167,
+      "mean": 0.3611,
+      "min": 0.2917,
+      "values": [
+       0.4167,
+       0.375,
+       0.2917
+      ]
+     },
+     "potato__late_blight": {
+      "max": 0.4091,
+      "mean": 0.3333,
+      "min": 0.2727,
+      "values": [
+       0.3182,
+       0.2727,
+       0.4091
+      ]
+     },
+     "raspberry__healthy": {
+      "max": 0.875,
+      "mean": 0.8611,
+      "min": 0.8333,
+      "values": [
+       0.8333,
+       0.875,
+       0.875
+      ]
+     },
+     "soybean__healthy": {
+      "max": 0.7692,
+      "mean": 0.7179,
+      "min": 0.6923,
+      "values": [
+       0.6923,
+       0.6923,
+       0.7692
+      ]
+     },
+     "squash__powdery_mildew": {
+      "max": 1.0,
+      "mean": 0.9744,
+      "min": 0.9615,
+      "values": [
+       0.9615,
+       1.0,
+       0.9615
+      ]
+     },
+     "strawberry__healthy": {
+      "max": 0.9,
+      "mean": 0.8833,
+      "min": 0.85,
+      "values": [
+       0.85,
+       0.9,
+       0.9
+      ]
+     },
+     "tomato__bacterial_spot": {
+      "max": 0.2727,
+      "mean": 0.2727,
+      "min": 0.2727,
+      "values": [
+       0.2727,
+       0.2727,
+       0.2727
+      ]
+     },
+     "tomato__early_blight": {
+      "max": 0.5625,
+      "mean": 0.5417,
+      "min": 0.5,
+      "values": [
+       0.5625,
+       0.5,
+       0.5625
+      ]
+     },
+     "tomato__healthy": {
+      "max": 0.6923,
+      "mean": 0.5641,
+      "min": 0.4615,
+      "values": [
+       0.5385,
+       0.6923,
+       0.4615
+      ]
+     },
+     "tomato__late_blight": {
+      "max": 0.7143,
+      "mean": 0.6667,
+      "min": 0.619,
+      "values": [
+       0.619,
+       0.6667,
+       0.7143
+      ]
+     },
+     "tomato__leaf_mold": {
+      "max": 0.6316,
+      "mean": 0.5965,
+      "min": 0.5263,
+      "values": [
+       0.6316,
+       0.6316,
+       0.5263
+      ]
+     },
+     "tomato__mosaic_virus": {
+      "max": 0.5,
+      "mean": 0.4667,
+      "min": 0.4,
+      "values": [
+       0.5,
+       0.5,
+       0.4
+      ]
+     },
+     "tomato__septoria_leaf_spot": {
+      "max": 0.6562,
+      "mean": 0.6354,
+      "min": 0.5938,
+      "values": [
+       0.6562,
+       0.5938,
+       0.6562
+      ]
+     },
+     "tomato__yellow_virus": {
+      "max": 0.9375,
+      "mean": 0.8125,
+      "min": 0.75,
+      "values": [
+       0.9375,
+       0.75,
+       0.75
+      ]
+     }
+    },
+    "train_seconds": {
+     "max": 183.7,
+     "mean": 183.5667,
+     "min": 183.4,
+     "values": [
+      183.4,
+      183.7,
+      183.6
+     ]
+    }
+   },
+   "params": 27542424,
+   "rounds": {
+    "1": {
+     "accuracy": 0.977,
+     "labels": 3,
+     "macro_f1": 0.9771
+    },
+    "2": {
+     "accuracy": 0.7851,
+     "labels": 13,
+     "macro_f1": 0.6251
+    },
+    "3": {
+     "accuracy": 0.783,
+     "labels": 20,
+     "macro_f1": 0.6728
+    },
+    "4": {
+     "accuracy": 0.8204,
+     "labels": 30,
+     "macro_f1": 0.765
+    }
+   }
+  }
+ },
+ "runs": {
+  "A_convnext_tiny_r1_s0": {
+   "accuracy": 0.9847,
+   "batch_size": 32,
+   "labels": 3,
+   "macro_f1": 0.9848,
+   "test_images": 261,
+   "train_images": 621,
+   "train_seconds": 34.3
+  },
+  "A_convnext_tiny_r2_s0": {
+   "accuracy": 0.7719,
+   "batch_size": 32,
+   "labels": 13,
+   "macro_f1": 0.6031,
+   "test_images": 456,
+   "train_images": 1493,
+   "train_seconds": 70.0
+  },
+  "A_convnext_tiny_r3_s0": {
+   "accuracy": 0.8013,
+   "batch_size": 32,
+   "labels": 20,
+   "macro_f1": 0.6885,
+   "test_images": 599,
+   "train_images": 2127,
+   "train_seconds": 98.0
+  },
+  "A_convnext_tiny_r4_s0": {
+   "accuracy": 0.8306,
+   "batch_size": 32,
+   "labels": 30,
+   "macro_f1": 0.7715,
+   "test_images": 785,
+   "train_images": 3065,
+   "train_seconds": 138.3
+  },
+  "A_convnext_tiny_r4_s1": {
+   "accuracy": 0.8204,
+   "batch_size": 32,
+   "labels": 30,
+   "macro_f1": 0.7565,
+   "test_images": 785,
+   "train_images": 3065,
+   "train_seconds": 137.3
+  },
+  "A_convnext_tiny_r4_s2": {
+   "accuracy": 0.8204,
+   "batch_size": 32,
+   "labels": 30,
+   "macro_f1": 0.7591,
+   "test_images": 785,
+   "train_images": 3065,
+   "train_seconds": 137.5
+  },
+  "A_swin_t_r1_s0": {
+   "accuracy": 0.977,
+   "batch_size": 32,
+   "labels": 3,
+   "macro_f1": 0.9771,
+   "test_images": 261,
+   "train_images": 621,
+   "train_seconds": 39.7
+  },
+  "A_swin_t_r2_s0": {
+   "accuracy": 0.7851,
+   "batch_size": 32,
+   "labels": 13,
+   "macro_f1": 0.6251,
+   "test_images": 456,
+   "train_images": 1493,
+   "train_seconds": 90.6
+  },
+  "A_swin_t_r3_s0": {
+   "accuracy": 0.783,
+   "batch_size": 32,
+   "labels": 20,
+   "macro_f1": 0.6728,
+   "test_images": 599,
+   "train_images": 2127,
+   "train_seconds": 128.2
+  },
+  "A_swin_t_r4_s0": {
+   "accuracy": 0.8204,
+   "batch_size": 32,
+   "labels": 30,
+   "macro_f1": 0.765,
+   "test_images": 785,
+   "train_images": 3065,
+   "train_seconds": 183.4
+  },
+  "A_swin_t_r4_s1": {
+   "accuracy": 0.8217,
+   "batch_size": 32,
+   "labels": 30,
+   "macro_f1": 0.7626,
+   "test_images": 785,
+   "train_images": 3065,
+   "train_seconds": 183.7
+  },
+  "A_swin_t_r4_s2": {
+   "accuracy": 0.8153,
+   "batch_size": 32,
+   "labels": 30,
+   "macro_f1": 0.7504,
+   "test_images": 785,
+   "train_images": 3065,
+   "train_seconds": 183.6
+  },
+  "B_convnext_tiny_r2_s0": {
+   "accuracy": 0.7785,
+   "batch_size": 32,
+   "labels": 13,
+   "macro_f1": 0.6063,
+   "test_images": 456,
+   "train_images": 872,
+   "train_seconds": 43.8
+  },
+  "B_convnext_tiny_r3_s0": {
+   "accuracy": 0.6427,
+   "batch_size": 32,
+   "labels": 20,
+   "macro_f1": 0.612,
+   "test_images": 599,
+   "train_images": 634,
+   "train_seconds": 32.5
+  },
+  "B_convnext_tiny_r4_s0": {
+   "accuracy": 0.386,
+   "batch_size": 32,
+   "labels": 30,
+   "macro_f1": 0.3848,
+   "test_images": 785,
+   "train_images": 938,
+   "train_seconds": 46.6
+  },
+  "B_swin_t_r2_s0": {
+   "accuracy": 0.7697,
+   "batch_size": 32,
+   "labels": 13,
+   "macro_f1": 0.5984,
+   "test_images": 456,
+   "train_images": 872,
+   "train_seconds": 57.0
+  },
+  "B_swin_t_r3_s0": {
+   "accuracy": 0.6678,
+   "batch_size": 32,
+   "labels": 20,
+   "macro_f1": 0.5865,
+   "test_images": 599,
+   "train_images": 634,
+   "train_seconds": 40.2
+  },
+  "B_swin_t_r4_s0": {
+   "accuracy": 0.4076,
+   "batch_size": 32,
+   "labels": 30,
+   "macro_f1": 0.3993,
+   "test_images": 785,
+   "train_images": 938,
+   "train_seconds": 59.5
+  }
+ },
+ "strategies": {
+  "models": {
+   "convnext_tiny": {
+    "round1": {
+     "accuracy": 0.9847
+    },
+    "rounds": {
+     "2": {
+      "A": {
+       "accuracy_all_seen": 0.7719,
+       "accuracy_new_labels": 0.4974,
+       "accuracy_old_labels": 0.977,
+       "accuracy_round1_labels": 0.977,
+       "macro_f1": 0.6031,
+       "train_images": 1493,
+       "train_seconds": 70.0
+      },
+      "B": {
+       "accuracy_all_seen": 0.7785,
+       "accuracy_new_labels": 0.5026,
+       "accuracy_old_labels": 0.9847,
+       "accuracy_round1_labels": 0.9847,
+       "macro_f1": 0.6063,
+       "train_images": 872,
+       "train_seconds": 43.8
+      }
+     },
+     "3": {
+      "A": {
+       "accuracy_all_seen": 0.8013,
+       "accuracy_new_labels": 0.8601,
+       "accuracy_old_labels": 0.7829,
+       "accuracy_round1_labels": 0.9808,
+       "macro_f1": 0.6885,
+       "train_images": 2127,
+       "train_seconds": 98.0
+      },
+      "B": {
+       "accuracy_all_seen": 0.6427,
+       "accuracy_new_labels": 0.8811,
+       "accuracy_old_labels": 0.568,
+       "accuracy_round1_labels": 0.6207,
+       "macro_f1": 0.612,
+       "train_images": 634,
+       "train_seconds": 32.5
+      }
+     },
+     "4": {
+      "A": {
+       "accuracy_all_seen": 0.8306,
+       "accuracy_new_labels": 0.8548,
+       "accuracy_old_labels": 0.823,
+       "accuracy_round1_labels": 0.977,
+       "macro_f1": 0.7715,
+       "train_images": 3065,
+       "train_seconds": 138.3
+      },
+      "B": {
+       "accuracy_all_seen": 0.386,
+       "accuracy_new_labels": 0.8548,
+       "accuracy_old_labels": 0.2404,
+       "accuracy_round1_labels": 0.0115,
+       "macro_f1": 0.3848,
+       "train_images": 938,
+       "train_seconds": 46.6
+      }
+     }
+    }
+   },
+   "swin_t": {
+    "round1": {
+     "accuracy": 0.977
+    },
+    "rounds": {
+     "2": {
+      "A": {
+       "accuracy_all_seen": 0.7851,
+       "accuracy_new_labels": 0.5282,
+       "accuracy_old_labels": 0.977,
+       "accuracy_round1_labels": 0.977,
+       "macro_f1": 0.6251,
+       "train_images": 1493,
+       "train_seconds": 90.6
+      },
+      "B": {
+       "accuracy_all_seen": 0.7697,
+       "accuracy_new_labels": 0.4974,
+       "accuracy_old_labels": 0.9732,
+       "accuracy_round1_labels": 0.9732,
+       "macro_f1": 0.5984,
+       "train_images": 872,
+       "train_seconds": 57.0
+      }
+     },
+     "3": {
+      "A": {
+       "accuracy_all_seen": 0.783,
+       "accuracy_new_labels": 0.8392,
+       "accuracy_old_labels": 0.7654,
+       "accuracy_round1_labels": 0.9579,
+       "macro_f1": 0.6728,
+       "train_images": 2127,
+       "train_seconds": 128.2
+      },
+      "B": {
+       "accuracy_all_seen": 0.6678,
+       "accuracy_new_labels": 0.8182,
+       "accuracy_old_labels": 0.6206,
+       "accuracy_round1_labels": 0.7395,
+       "macro_f1": 0.5865,
+       "train_images": 634,
+       "train_seconds": 40.2
+      }
+     },
+     "4": {
+      "A": {
+       "accuracy_all_seen": 0.8204,
+       "accuracy_new_labels": 0.8817,
+       "accuracy_old_labels": 0.8013,
+       "accuracy_round1_labels": 0.9579,
+       "macro_f1": 0.765,
+       "train_images": 3065,
+       "train_seconds": 183.4
+      },
+      "B": {
+       "accuracy_all_seen": 0.4076,
+       "accuracy_new_labels": 0.8763,
+       "accuracy_old_labels": 0.2621,
+       "accuracy_round1_labels": 0.0575,
+       "macro_f1": 0.3993,
+       "train_images": 938,
+       "train_seconds": 59.5
+      }
+     }
+    }
+   }
+  },
+  "seed": 0
+ },
+ "versions": {
+  "cudnn": 92400,
+  "torch": "2.14.1+cu130"
+ }
+}

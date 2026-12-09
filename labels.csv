@@ -1,0 +1,32 @@
+source,folder,label,use
+ibean,angular_leaf_spot,bean__angular_leaf_spot,1
+ibean,bean_rust,bean__rust,1
+ibean,healthy,bean__healthy,1
+plantdoc,Apple Scab Leaf,apple__scab,1
+plantdoc,Apple leaf,apple__healthy,1
+plantdoc,Apple rust leaf,apple__rust,1
+plantdoc,Bell_pepper leaf,bell_pepper__healthy,1
+plantdoc,Bell_pepper leaf spot,bell_pepper__leaf_spot,1
+plantdoc,Blueberry leaf,blueberry__healthy,1
+plantdoc,Cherry leaf,cherry__healthy,1
+plantdoc,Corn Gray leaf spot,corn__gray_leaf_spot,1
+plantdoc,Corn leaf blight,corn__leaf_blight,1
+plantdoc,Corn rust leaf,corn__rust,1
+plantdoc,Peach leaf,peach__healthy,1
+plantdoc,Potato leaf early blight,potato__early_blight,1
+plantdoc,Potato leaf late blight,potato__late_blight,1
+plantdoc,Raspberry leaf,raspberry__healthy,1
+plantdoc,Soyabean leaf,soybean__healthy,1
+plantdoc,Squash Powdery mildew leaf,squash__powdery_mildew,1
+plantdoc,Strawberry leaf,strawberry__healthy,1
+plantdoc,Tomato Early blight leaf,tomato__early_blight,1
+plantdoc,Tomato Septoria leaf spot,tomato__septoria_leaf_spot,1
+plantdoc,Tomato leaf,tomato__healthy,1
+plantdoc,Tomato leaf bacterial spot,tomato__bacterial_spot,1
+plantdoc,Tomato leaf late blight,tomato__late_blight,1
+plantdoc,Tomato leaf mosaic virus,tomato__mosaic_virus,1
+plantdoc,Tomato leaf yellow virus,tomato__yellow_virus,1
+plantdoc,Tomato mold leaf,tomato__leaf_mold,1
+plantdoc,Tomato two spotted spider mites leaf,tomato__spider_mites,0
+plantdoc,grape leaf,grape__healthy,1
+plantdoc,grape leaf black rot,grape__black_rot,1

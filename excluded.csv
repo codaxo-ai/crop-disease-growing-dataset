@@ -1,0 +1,24 @@
+path,sha256,source,folder,reason
+plantdoc/test/Corn Gray leaf spot/IMG_42231.jpg,ee3838e2249e671b7b4510b0d3831f30882e2bcbf20c9c8c42ee8f4e1b95fcce,plantdoc,Corn Gray leaf spot,label_conflict
+plantdoc/test/Corn leaf blight/2015070295153021.jpg,6e777d1b6829140e66573f918c0f1681ca4cd2979859c37435c84977153ec223,plantdoc,Corn leaf blight,label_conflict
+plantdoc/test/Corn leaf blight/corn-gray-leaf-spot-f4.jpg,9120578a76fd8539da220def6e0609ebb2435decc7a9c34b949e46e86e794c8d,plantdoc,Corn leaf blight,label_conflict
+plantdoc/test/Potato leaf early blight/backus-056-potato-blight.jpg,64c0f7b5701e815769bad881c0834ffb3b58018233fc3af42c3a1b7968f86973,plantdoc,Potato leaf early blight,label_conflict
+plantdoc/test/Potato leaf late blight/1421_0.jpeg?itok=FMtmgePj.jpg,c53ad8d40c38debfbc0b79a87d0f3649c20b933a65f5b78a6931f59d06aad498,plantdoc,Potato leaf late blight,label_conflict
+plantdoc/test/Potato leaf late blight/5816740026_d42ef24413_Phytophthora-Infestans.jpg,a981ee59e5e1dcafd0d225f74369a05969200352c17743318c31987083ab6f4c,plantdoc,Potato leaf late blight,label_conflict
+plantdoc/test/Potato leaf late blight/irish-blight-symptoms-on-potato-leaves-atmf8b.jpg,9dd93b4217495fbb725cfdded86d3dc5f98955c9616fff5323be1a00df17be8b,plantdoc,Potato leaf late blight,label_conflict
+plantdoc/test/Tomato leaf bacterial spot/tomato_V8.jpg,e23a29c94b58aac28e92f57f95eb6f53e99c874323cb2b90ebd327085721574e,plantdoc,Tomato leaf bacterial spot,label_conflict
+plantdoc/train/Blueberry leaf/blueberry-leaves-normal-above-and-iron-deficient-below-bgahf8.jpg,07b9b0a3395d6643e0033f5327c188305479c20a67b9e0081efec85139d63306,plantdoc,Blueberry leaf,exact_duplicate_of:plantdoc/test/Blueberry leaf/blueberry-leaves-normal-above-and-iron-deficient-below-bgahf8.jpg
+plantdoc/train/Corn Gray leaf spot/2015070295153021.jpg,6e777d1b6829140e66573f918c0f1681ca4cd2979859c37435c84977153ec223,plantdoc,Corn Gray leaf spot,label_conflict
+plantdoc/train/Corn Gray leaf spot/corn-gray-leaf-spot-f4.jpg,9120578a76fd8539da220def6e0609ebb2435decc7a9c34b949e46e86e794c8d,plantdoc,Corn Gray leaf spot,label_conflict
+plantdoc/train/Corn leaf blight/IMG_42231.jpg,ee3838e2249e671b7b4510b0d3831f30882e2bcbf20c9c8c42ee8f4e1b95fcce,plantdoc,Corn leaf blight,label_conflict
+plantdoc/train/Potato leaf early blight/1421_0.jpeg?itok=FMtmgePj.jpg,c53ad8d40c38debfbc0b79a87d0f3649c20b933a65f5b78a6931f59d06aad498,plantdoc,Potato leaf early blight,label_conflict
+plantdoc/train/Potato leaf early blight/18028_1.jpg,e5f14a70fc7a687a5846749d5499872c7c3320e81aea1358e481f7100b7ba242,plantdoc,Potato leaf early blight,label_conflict
+plantdoc/train/Potato leaf early blight/5816740026_d42ef24413_Phytophthora-Infestans.jpg,a981ee59e5e1dcafd0d225f74369a05969200352c17743318c31987083ab6f4c,plantdoc,Potato leaf early blight,label_conflict
+plantdoc/train/Potato leaf early blight/irish-blight-symptoms-on-potato-leaves-atmf8b.jpg,9dd93b4217495fbb725cfdded86d3dc5f98955c9616fff5323be1a00df17be8b,plantdoc,Potato leaf early blight,label_conflict
+plantdoc/train/Potato leaf late blight/24064_1.jpg,e5f14a70fc7a687a5846749d5499872c7c3320e81aea1358e481f7100b7ba242,plantdoc,Potato leaf late blight,label_conflict
+plantdoc/train/Potato leaf late blight/backus-056-potato-blight.jpg,64c0f7b5701e815769bad881c0834ffb3b58018233fc3af42c3a1b7968f86973,plantdoc,Potato leaf late blight,label_conflict
+plantdoc/train/Tomato Septoria leaf spot/early-blight-septoria-ls-fig-3.jpg,93c989d8551209bf34d4002ee9fae48ddbf6ab66fc3c27466c0473bcc7c0a2b7,plantdoc,Tomato Septoria leaf spot,exact_duplicate_of:plantdoc/test/Tomato Septoria leaf spot/early-blight-septoria-ls-fig-3.jpg
+plantdoc/train/Tomato Septoria leaf spot/tomato_V8.jpg,e23a29c94b58aac28e92f57f95eb6f53e99c874323cb2b90ebd327085721574e,plantdoc,Tomato Septoria leaf spot,label_conflict
+plantdoc/train/Tomato leaf yellow virus/tylcv-seminar-1-638.jpg,3c52144e19e95cc3d4170407eaf729d0981b934615eaa183f7f5aa29d8ef265a,plantdoc,Tomato leaf yellow virus,exact_duplicate_of:plantdoc/test/Tomato leaf yellow virus/tylcv-seminar-1-638.jpg
+plantdoc/train/Tomato two spotted spider mites leaf/SpotSpeckBlightMite-1l4v879.jpg,7a39980b4f6448958db22a28da7b409e74834a820592f7302b5547703ab61578,plantdoc,Tomato two spotted spider mites leaf,class_not_used
+plantdoc/train/Tomato two spotted spider mites leaf/comparing-diseases-4-canker-tomato-1y51ejs.jpg,2c59025109d5e9a2cfba879cfde943fa3d238a4dbaf2e44763b986d6bef5c22d,plantdoc,Tomato two spotted spider mites leaf,class_not_used
